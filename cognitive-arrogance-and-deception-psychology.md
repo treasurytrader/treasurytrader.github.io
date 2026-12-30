@@ -2,7 +2,7 @@
 layout: default
 title: "인지적 오만과 기만전술의 심리학: 정보 실패와 전략적 기만의 인지 메커니즘"
 ---
-#### 인지적 오만과 기만전술의 심리학: 정보 실패와 전략적 기만의 인지 메커니즘
+### 인지적 오만과 기만전술의 심리학: 정보 실패와 전략적 기만의 인지 메커니즘
 
 > ![](images2/cognitive-arrogance-and-deception-psychology.jpg)
 
