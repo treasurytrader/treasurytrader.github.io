@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css" />
+<!-- <script src="jquery.js"></script> -->
+<script src="header.js"></script>
+  <style>
+    .viewer-frame {
+      width: 100%;
+      height: calc(100dvh - 50px);
+      border: none;
+    }
+  </style>
+</head>
+<body>
+<header>
+<p><h3 id="title">CME 국채 선물 합성 차트(FOB) 분석 및 시장 미시구조 원리</h3></p>
+<hr />
+</header>
+<div id="header"></div>
+<!-- 상단 -->
+<iframe class="viewer-frame" src="/pdfjs/web/viewer.html?file=../../cme_fob_microstructure_analysis.pdf"></iframe>
+<!-- 하단 -->
+<div id="footer"></div>
+<footer>
+<hr />
+<p><a href="#">처음으로</a></p>
+</footer>
+<script src="footer.js"></script>
+</body>
+</html>
